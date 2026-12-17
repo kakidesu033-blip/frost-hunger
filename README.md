@@ -1,17 +1,25 @@
-# フロストハンガー 紹介ページ
+# フロストハンガー（Frost Hunger）1.0
 
-フロストハンガーは Minecraft の非公式ファン作品です。Mojang および Microsoft の承認を受けておらず、両社との提携・関連はありません。
+北の大地で船の脱出を目指すクルーと、それを阻む人狼のサバイバルゲームです。通常戦は1〜8人で開始できます。
 
-制作・運営：kakiゲーム。お問い合わせ：kakidesu033@gmail.com
+**[MOD 1.0 をダウンロード（JAR）](https://github.com/kakidesu033-blip/frost-hunger/releases/download/v1.0/Frost-Hunger-1.0.jar)**　｜　[リリース詳細](https://github.com/kakidesu033-blip/frost-hunger/releases/tag/v1.0)　｜　[プレイヤーガイド](https://kakidesu033-blip.github.io/frost-hunger/)　｜　[解説動画](https://youtu.be/FnDxUKQl_MY)
 
-GitHub Pages の公開元は main ブランチの /docs。サイトの公開とゲームの配布は個別に行えます。
+## ゲームに参加する
 
-配布開始時は GitHub Releases の正式版に Frost-Hunger-0.53.82.zip のようなバージョン付きZIPを添付し、リリース本文の冒頭にプレイヤー向けの変更を1行ずつ記載してください。ページは GitHub が最新版と指定した正式版のZIPと、直近の正式リリースの本文を読み込みます。下書きとプレリリースは対象外です。
+1. Minecraft Java Edition 1.20.1 に [Forge 47.3.5](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html#:~:text=47.3.5) を導入し、一度起動して終了します。
+2. ゲームディレクトリの `mods` に `Frost-Hunger-1.0.jar` と [Simple Voice Chat の Forge 版 1.20.1-2.6.4](https://modrinth.com/mod/simple-voice-chat/version/forge-1.20.1-2.6.4) を入れます。旧版の重複を避け、主催者と参加者でバージョンをそろえてください。
+3. 起動後に「Mods」で両方を確認し、主催者が案内したサーバーへ接続します。
 
-標準の github.io URL では公開元リポジトリを自動判定します。配布用リポジトリを分ける場合や独自ドメインの場合は、docs/index.html の release-repository メタタグに owner/repository を設定してください。
+## 主催者の方へ
 
-ローカルで見るには docs/index.html を開いてください。
+サーバー側にも同じMODを導入してください。試合用に新しいワールドを用意し、OP権限で `/frosthunger build` を実行します。再設営すると会場の編集内容と収納がリセットされます。同じ会場で遊び直すときは `/frosthunger reset` を使用してください。
 
-## 公開時の配布物
+[参加準備とボイスチャット](https://kakidesu033-blip.github.io/frost-hunger/start.html) · [ルール](https://kakidesu033-blip.github.io/frost-hunger/guide.html) · [アイテム](https://kakidesu033-blip.github.io/frost-hunger/items.html) · [マップ](https://kakidesu033-blip.github.io/frost-hunger/map.html)
 
-GitHub Releases の説明にも制作・運営者、問い合わせ先、上記の非公式表記を記載します。ゲーム本体、改変したクライアント・サーバー、公式素材の抜き出しは配布対象から除外し、公開する自作MOD・ワールドに使用した音源などの第三者素材は個別に再配布条件を確認します。
+配布ファイルはリリースの **Frost-Hunger-1.0.jar** です。GitHubが自動生成する「Source code」にはMOD本体は含まれません。
+
+SHA-256　`0a2c40ce885a76afe19a723e43fd15d0adb66c39951d3c4b24ea3cfd3d96a716`
+
+制作・運営　[kakiゲーム](https://x.com/kakisan116)
+
+本作は Minecraft の非公式ファン作品です。Mojang および Microsoft の承認・提携を受けていません。
