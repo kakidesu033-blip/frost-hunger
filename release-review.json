@@ -1,0 +1,23 @@
+{
+  "tag": "v1.0.13",
+  "jar": "sha256:2f572f81876fc53d8e1605fc4d4072971ebfb3f2896dc770de3141f9d451e5dd",
+  "notes": "8ff2dee3bbc8bceb86d26eb6bb514942425b60573d0d9c1e130257d3917e1a94",
+  "files": {
+    "README.md": "3b7f24bbfe1cdd50d85a29abff8145de29b8de344280368881e58ef817361f13",
+    "docs/latest-mod.js": "a0bd80f1163515c349a275922bd9b0efd5a3ee93742fbeb0a82b7c5d999a9d62",
+    "docs/crew.html": "eb6dd11ee8939c9b938c00342ab1c2744e1e6dbe063906a179195edefcf48279",
+    "docs/download.html": "dcd0aa3100b99fe867d7435dbf3cbf12df7f8da572e936ed1b57c9de5ef161fc",
+    "docs/guide.html": "875d3f4314865f27f1f617120ff97904b442c08b9ded57589a8997781ef8499d",
+    "docs/home.html": "933ac8fe3203bd752feddfad0d195f09332bf58f08f281593c1b0237b065f57a",
+    "docs/index.html": "6c13439e9aa9aa67632de3794fed6e4c8b159db1c4f43f8472f2bf9a32a911f5",
+    "docs/items.html": "1316094e9a9bbd717427f5dbeaf941fa608aeea8d21b692a74a771711949cc4a",
+    "docs/map.html": "0182eaad4b14902ef920db6cba4f52b85077afe284bdc7a70b73d60d4fc374ec",
+    "docs/objects.html": "1df725e850588e60a0363844439b00b0a2b95163cd7c48d84b3836085b72b5a5",
+    "docs/players.html": "d5712920d10a78e013cf87d02027c570a642f69384468aeaf82679ee01536115",
+    "docs/report.html": "b2ad91ba48d4037038223423aed246c2dbfe639be93c95c679c4d2245b24d109",
+    "docs/roles.html": "edb3d9625986f08d812ff8bd3882d77cce0b38034c714d224654e39393253355",
+    "docs/start.html": "4eb3328809b097d1e1b46372f7b9930e0b084abb7e292640a97a27a49b5321b2",
+    "docs/thanks.html": "b54f17a3f6280bd2eb6f3a23f64e367fc681fd6eab491494f0726ce3b93fb0e2",
+    "docs/wolf.html": "0f5fcbfc3b5c93f6bee0d54de50cb66fd16795886fd0e3826e50eb20b18deda4"
+  }
+}
