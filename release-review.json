@@ -1,23 +1,23 @@
 {
-  "tag": "v1.0.14",
-  "jar": "sha256:efd732b5239711aacb9d7369da421e103444872117630036078920718d13942b",
-  "notes": "6675d3202fb99a2c956338fe2e837296243accc449bf07eba2e358ac8fcfd20a",
+  "tag": "v1.0.21",
+  "jar": "sha256:8055d57b959ac3d281daa855cfbb5892ebc1925f0a173bda8cae47731cfd58dd",
+  "notes": "ac0be958f97d8df84617c1453d900b307b4d96b0cf133687d66df9809a7828fb",
   "files": {
-    "README.md": "d093490691db283f3c249c0fc127d18ad82b32dd2e737d7395c39a9508cdcc6f",
+    "README.md": "7e7cb97a69e7ac77342df0df9563299d88351557e107e3f5e9719ca0d7699fe9",
     "docs/latest-mod.js": "a0bd80f1163515c349a275922bd9b0efd5a3ee93742fbeb0a82b7c5d999a9d62",
-    "docs/crew.html": "bf705b3d6227dcc9a3aeee7deb9f5a687d3f125449912a0302aaa87c22b01308",
+    "docs/crew.html": "abf175f205d46846b7c38d7fc62cd55725fb404aa3c706d0be5e58db0c6428f8",
     "docs/download.html": "dcd0aa3100b99fe867d7435dbf3cbf12df7f8da572e936ed1b57c9de5ef161fc",
-    "docs/guide.html": "875d3f4314865f27f1f617120ff97904b442c08b9ded57589a8997781ef8499d",
+    "docs/guide.html": "d75fd6e09bd148bc4f97d2b580f1223ad919b6db2a19f8732a9325d40d99b043",
     "docs/home.html": "933ac8fe3203bd752feddfad0d195f09332bf58f08f281593c1b0237b065f57a",
-    "docs/index.html": "1a7f5633f39823777c148e9526225b08f52c498df8a23c37fc78b0e443ca75b9",
-    "docs/items.html": "ed3662214d71a67b0eee8ae3d5f58a60a757cf692debcab8fe9266066ea912c3",
+    "docs/index.html": "6d0d521af9ba75675fe768a331ba2ecfa91fca3df5f6bd002b4f4b9a31449ea9",
+    "docs/items.html": "8414b9edb7751955a02e96353044b7b2b158634014e90fff6c9812615c782409",
     "docs/map.html": "0182eaad4b14902ef920db6cba4f52b85077afe284bdc7a70b73d60d4fc374ec",
-    "docs/objects.html": "1df725e850588e60a0363844439b00b0a2b95163cd7c48d84b3836085b72b5a5",
+    "docs/objects.html": "cab16c42f9b713cccb76df44af63c55754bef604035aa9fed5164ff81e1c99d0",
     "docs/players.html": "d5712920d10a78e013cf87d02027c570a642f69384468aeaf82679ee01536115",
     "docs/report.html": "b2ad91ba48d4037038223423aed246c2dbfe639be93c95c679c4d2245b24d109",
     "docs/roles.html": "edb3d9625986f08d812ff8bd3882d77cce0b38034c714d224654e39393253355",
-    "docs/start.html": "4eb3328809b097d1e1b46372f7b9930e0b084abb7e292640a97a27a49b5321b2",
+    "docs/start.html": "0b12943134b2fbbe0575a98b939feed68dc1824117b7f15fbc6470ef15c1a7f4",
     "docs/thanks.html": "b54f17a3f6280bd2eb6f3a23f64e367fc681fd6eab491494f0726ce3b93fb0e2",
-    "docs/wolf.html": "0f5fcbfc3b5c93f6bee0d54de50cb66fd16795886fd0e3826e50eb20b18deda4"
+    "docs/wolf.html": "96f7c5895f5f5cc5b001d059ce506f7a4e2fc0c3a6b5c39b75609abd9cdbe5ac"
   }
 }
