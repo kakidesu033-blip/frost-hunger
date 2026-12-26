@@ -1,15 +1,15 @@
 {
-  "tag": "v1.0.20",
-  "jar": "sha256:7c1055b7e1acf3c94a118045160bfb343602ff907f4a2b590c7c8337c1910b3f",
-  "notes": "d919f49e68a8fff4d15aab9264e2cffca305ea755d029dd31b4ae8e6252487f8",
+  "tag": "v1.0.21",
+  "jar": "sha256:8055d57b959ac3d281daa855cfbb5892ebc1925f0a173bda8cae47731cfd58dd",
+  "notes": "ac0be958f97d8df84617c1453d900b307b4d96b0cf133687d66df9809a7828fb",
   "files": {
-    "README.md": "b02a87ef93ea33365abc096f892b90996443f4b812dd9246b61cf7c270037c4c",
+    "README.md": "7e7cb97a69e7ac77342df0df9563299d88351557e107e3f5e9719ca0d7699fe9",
     "docs/latest-mod.js": "a0bd80f1163515c349a275922bd9b0efd5a3ee93742fbeb0a82b7c5d999a9d62",
     "docs/crew.html": "abf175f205d46846b7c38d7fc62cd55725fb404aa3c706d0be5e58db0c6428f8",
     "docs/download.html": "dcd0aa3100b99fe867d7435dbf3cbf12df7f8da572e936ed1b57c9de5ef161fc",
     "docs/guide.html": "d75fd6e09bd148bc4f97d2b580f1223ad919b6db2a19f8732a9325d40d99b043",
     "docs/home.html": "933ac8fe3203bd752feddfad0d195f09332bf58f08f281593c1b0237b065f57a",
-    "docs/index.html": "0ef53cfb05857fcd8723d5dfb8ab0f8a311e3d336a791f80dca491ac71bebca8",
+    "docs/index.html": "6d0d521af9ba75675fe768a331ba2ecfa91fca3df5f6bd002b4f4b9a31449ea9",
     "docs/items.html": "8414b9edb7751955a02e96353044b7b2b158634014e90fff6c9812615c782409",
     "docs/map.html": "0182eaad4b14902ef920db6cba4f52b85077afe284bdc7a70b73d60d4fc374ec",
     "docs/objects.html": "cab16c42f9b713cccb76df44af63c55754bef604035aa9fed5164ff81e1c99d0",
@@ -18,6 +18,6 @@
     "docs/roles.html": "edb3d9625986f08d812ff8bd3882d77cce0b38034c714d224654e39393253355",
     "docs/start.html": "0b12943134b2fbbe0575a98b939feed68dc1824117b7f15fbc6470ef15c1a7f4",
     "docs/thanks.html": "b54f17a3f6280bd2eb6f3a23f64e367fc681fd6eab491494f0726ce3b93fb0e2",
-    "docs/wolf.html": "b243074caf344cc6b60f0758e2c5da2f650045c6c2daaafcfa6964cb0ae64fad"
+    "docs/wolf.html": "96f7c5895f5f5cc5b001d059ce506f7a4e2fc0c3a6b5c39b75609abd9cdbe5ac"
   }
 }

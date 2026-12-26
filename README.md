@@ -18,7 +18,7 @@
 
 GitHub Releases の「Assets」にあるJARがMOD本体です。「Source code」にはMOD本体は含まれません。配布ファイルのSHA-256も「Assets」で確認できます。
 
-ガイドの確認対象　`v1.0.20`
+ガイドの確認対象　`v1.0.21`
 
 制作・運営　[kakiゲーム](https://x.com/kakisan116)
 
