@@ -1,16 +1,16 @@
 {
-  "tag": "v1.0.22",
-  "jar": "sha256:da12daa9ed1846d0c49d78750f1832d4eb6aa78556758cdcdef81ffa8f077b78",
-  "notes": "c138ad2fdd03663a2b7784ebdb4bb1eeff96b8c505a575ecdbad56e8cc81763d",
+  "tag": "v1.0.24",
+  "jar": "sha256:30836184ce3452467f3599eeaa41a33332fc963725992c37a21bcfd6195ec343",
+  "notes": "e539b82721e034e5656adc29256bfae17ee7143aac4d5986aac331b823bd9a72",
   "files": {
-    "README.md": "f7aa775d68ec33f53cc3ebb93ccf479c52bc6d3aeab92cb084642e78afd3234c",
+    "README.md": "d4c9a4e9892cd60be39c16f57b07507be65974b8f0d29bbafeea992b6b91e5ac",
     "docs/latest-mod.js": "a0bd80f1163515c349a275922bd9b0efd5a3ee93742fbeb0a82b7c5d999a9d62",
-    "docs/crew.html": "abf175f205d46846b7c38d7fc62cd55725fb404aa3c706d0be5e58db0c6428f8",
+    "docs/crew.html": "1dfe411712d138baf7e88983f6bdc6db01e3d9a64f340fc61a8471b265eb3809",
     "docs/download.html": "dcd0aa3100b99fe867d7435dbf3cbf12df7f8da572e936ed1b57c9de5ef161fc",
-    "docs/guide.html": "d75fd6e09bd148bc4f97d2b580f1223ad919b6db2a19f8732a9325d40d99b043",
+    "docs/guide.html": "50e96c36e70b254b349807826634efb5adb21aa12aa141f982b32ce16f6cca36",
     "docs/home.html": "933ac8fe3203bd752feddfad0d195f09332bf58f08f281593c1b0237b065f57a",
-    "docs/index.html": "76ea4c0b4e3e7518d5d1bcb2aba34f0e91a96b8440f38e4260d9420590f62411",
-    "docs/items.html": "742f39bbafc273ffebfec9d2658f98e8a0d6f24aafc8a4021c49697ddbe18d1a",
+    "docs/index.html": "2c48b713134bf0b2af0122a94127d02784f9adac0760714de25efd384ff8836c",
+    "docs/items.html": "16a684db84183cec9dd616957a5f41e6b6f3a4b8a408f2753ac65b79a839c19a",
     "docs/map.html": "0182eaad4b14902ef920db6cba4f52b85077afe284bdc7a70b73d60d4fc374ec",
     "docs/objects.html": "465a526ae0cf90159e9032b7afe14ec35782358df39e69d45b754e3e9a373b8b",
     "docs/players.html": "d5712920d10a78e013cf87d02027c570a642f69384468aeaf82679ee01536115",
@@ -18,6 +18,6 @@
     "docs/roles.html": "edb3d9625986f08d812ff8bd3882d77cce0b38034c714d224654e39393253355",
     "docs/start.html": "0b12943134b2fbbe0575a98b939feed68dc1824117b7f15fbc6470ef15c1a7f4",
     "docs/thanks.html": "b54f17a3f6280bd2eb6f3a23f64e367fc681fd6eab491494f0726ce3b93fb0e2",
-    "docs/wolf.html": "d9ec139b45be187b06095b5d0be1e813f2dc79996851e3f025d118dc4679e3e3"
+    "docs/wolf.html": "3350ad7c7e1e1ddaff3765a984593dcca3af172073d17e8ca263e73b9c39412f"
   }
 }
