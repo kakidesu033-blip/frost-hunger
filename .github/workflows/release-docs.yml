@@ -1,0 +1,31 @@
+name: Release documentation
+on:
+  pull_request:
+    branches: [main]
+  merge_group:
+  push:
+    branches: [main]
+  release:
+    types: [published, edited, released, deleted, unpublished]
+  workflow_dispatch:
+  schedule:
+    - cron: '37 */6 * * *'
+permissions:
+  contents: read
+jobs:
+  guard:
+    name: Frost Hunger release guard
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: ${{ github.event_name == 'release' && 'refs/heads/main' || github.sha }}
+          persist-credentials: false
+      - name: Test invalid README, HTML and release data
+        run: python3 -m unittest -v test_guard
+      - name: Verify release, JAR, README, HTML and review record
+        run: python3 release_guard.py
+      - name: Compare deployed Pages with main
+        if: github.event_name == 'release' || github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main')
+        run: python3 release_guard.py --live
